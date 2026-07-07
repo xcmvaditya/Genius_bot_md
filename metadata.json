@@ -1,0 +1,8 @@
+{
+  "name": "WhatsApp Session ID Generator",
+  "description": "Generate private session IDs securely for the Genius Aditya MD WhatsApp Bot using official pairing codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
